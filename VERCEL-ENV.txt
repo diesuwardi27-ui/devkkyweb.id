@@ -1,0 +1,9 @@
+Atur environment variables di Vercel → Project → Settings → Environment Variables:
+
+PAYGATE_API_KEY = API key PayGateMe (jangan taruh di frontend)
+PAYGATE_API_BASE = https://payget.marilang.com (opsional)
+REACTION_CH_API_KEY = API key Reaction CH (jangan taruh di frontend)
+
+Setelah menambahkan/mengubah environment variables, lakukan Redeploy.
+
+Catatan: endpoint PayGate memakai kontrak yang sudah ada di source awal (POST /v1/payments dengan reference dan amount, GET /v1/payments/{id}). Verifikasi dengan dokumentasi PayGateMe sebelum transaksi produksi.
